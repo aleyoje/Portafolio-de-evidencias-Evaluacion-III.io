@@ -1,0 +1,36 @@
+.grid-cosmos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta {
+  background: #111;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.icono {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: row;
+  max-width: 100vw;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

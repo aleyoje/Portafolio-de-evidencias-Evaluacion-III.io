@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/style.css">
+    <title>Cosmic Classifier</title>
+</head>
+
+<header>
+    <nav>
+        <a href = "AboutUs.html">Acerca de Stargazers</a>
+        <!-- <a href = "Profile.html">Perfil de usuario</a> -->
+    </nav>
+</header>
+
+<body>
+    <h1>Cosmic Classifier</h1>
+    <h5> Transformando datos astronómicos en conocimiento accesible</h5>
+
+    <!-- <p id="UltravioletResultado">Ultraviolet (u)</p>
+    <p id="GreenResultado">Green (g)</p>
+    <p id="RedResultado">Red (r)</p> -->
+
+    <div class = formulario>
+
+    <input type="text" placeholder="Enter Ultraviolet (u)" id="ultravioletInput">
+    <input type="text" placeholder="Enter Green (g)" id="greenInput">
+    <input type="text" placeholder="Enter Red (r)" id="redInput">
+    <input type="text" placeholder="Enter Near-infrared (i)" id="iInfraredInput">
+    <input type="text" placeholder="Enter Z-infrared (z)" id="zInfraredInput">
+    <input type="text" placeholder="Enter Redshift (r)" id="redshiftInput">
+    
+    
+    <button onclick="classify()">Classify</button>
+
+    </div>
+
+    <div id="galeria" class="grid-cosmos"></div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

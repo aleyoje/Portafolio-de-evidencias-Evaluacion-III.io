@@ -1,0 +1,67 @@
+body {
+  background-color: rgb(208, 150, 164);
+  color: rgb(255, 233, 125);
+  /* font-family: sans-serif; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+
+  font-family: Playwrite DE SAS;
+}
+ 
+/* .simple-linear {
+  background-color: linear-gradient(blue, pink);
+} */
+ 
+.oculto {
+  display: none !important;
+}
+ 
+ 
+/* 🚨 EL RETO COMIENZA AQUÍ 🚨 */
+.contenedor-poster {
+  width: 400px;
+  height: 600px;
+  background-color: #c7dddb;
+  position: relative; /* Para que la capa de texto flote encima */
+  mix-blend-mode: multiply;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 10px solid rgb(225, 63, 124); /*Magenta*/
+  box-shadow: rgba(119, 38, 61, 0.574) 0 10px 15px -3px, rgba(102, 23, 73, 0.533) 0 4px 6px -2px;
+}
+ 
+ 
+#imagen-fondo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Evita que la foto se aplaste */
+  border: 1px solid rgb(88, 15, 59);
+  margin-bottom: 25px;
+}
+ 
+ 
+.capa-texto {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  box-sizing: border-box;
+  backdrop-filter: blur(10px);
+}
+ 
+ 
+button {
+  margin-top: 20px;
+  padding: 15px 30px;
+  cursor: pointer;
+  color: rgb(41, 38, 29);
+  /* color-background: transparent; */
+  border: 6px dotted rgb(244, 238, 227);
+  border-radius: 5px;
+  font-weight: bold;
+}

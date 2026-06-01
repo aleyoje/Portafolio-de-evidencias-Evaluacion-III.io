@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Póster Vivo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&display=swap" rel="stylesheet">
+  
+
+</head>
+<body>
+ 
+ 
+  <!-- El Contenedor del Póster -->
+  <div class="contenedor-poster">
+    <div id="pantalla-carga">Buscando inspiración...</div>
+    
+    <div id="poster" class="oculto">
+      <img id="imagen-fondo" src="" alt="Fondo aleatorio">
+      <div class="capa-texto">
+        <h1 id="texto-frase">---</h1>
+        <p id="texto-autor">---</p>
+      </div>
+    </div>
+  </div>
+ 
+ 
+  <button id="btn-generar">Cambiar Póster</button>
+ 
+ 
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

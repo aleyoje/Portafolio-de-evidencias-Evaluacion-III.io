@@ -1,0 +1,39 @@
+body{
+  background-color: antiquewhite;
+  font-family: Helvetica;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+.grid-personajes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tarjeta{
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-10px);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.rol{
+  font-weight: bold;
+  color: magenta;
+}
